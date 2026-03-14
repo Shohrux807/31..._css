@@ -1,0 +1,51 @@
+.Container{
+    border: 1px solid blue;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.box-1{
+    width: 24%;
+    height: 200px;
+    background-color: rgb(149, 208, 21);
+    border: 1px solid red;
+}
+.box-2{
+    width: 32%;
+    height: 200px;
+    background-color: rgb(46, 97, 239);
+    border: 1px solid green;
+    
+}
+.box-3{
+    width: 48%;
+    height: 200px;
+    background-color: yellow;
+    border: 1px solid rgb(35, 225, 45);
+}
+.box-4{
+    width: 24%;
+    height: 200px;
+    background-color: red;
+    border: 1px solid rgb(138, 36, 226);
+}
+.box-5{
+    width: 24%;
+    height: 200px;
+    background-color: green;
+    border: 1px solid rgb(235, 196, 23);
+}
+.box-6{
+    width: 24%;
+    height: 200px;
+    background-color: aqua;
+    border: 1px solid rgb(215, 38, 174);
+}
+.box-7{
+    width: 24%;
+    height: 200px;
+    background-color: cornflowerblue;
+    border: 1px solid rgb(48, 230, 206);
+}
